@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-stone-50: #FDF8F5;
+  --color-stone-100: #F9EBE2;
+  --color-stone-200: #F1DCCC;
+  --color-stone-300: rgba(45, 45, 45, 0.1);
+  --color-stone-400: rgba(45, 45, 45, 0.4);
+  --color-stone-600: rgba(45, 45, 45, 0.7);
+  --color-stone-800: #3A3A3A;
+  --color-stone-900: #2D2D2D;
+  --color-orange-100: #F9EBE2;
+  --color-orange-500: #E67E51;
+  --color-orange-600: #D86A3C;
+  --color-orange-800: #A84920;
+  
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Playfair Display", "Georgia", serif;
+}
+
+body {
+  background-color: var(--color-stone-50);
+  color: var(--color-stone-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.glass {
+  background: rgba(253, 248, 245, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.soft-shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.pill-mask {
+  border-radius: 170px 170px 20px 20px;
+  border: 8px solid #FFFFFF;
+  background-color: var(--color-orange-100);
+}
+
+.cta-btn {
+  background-color: var(--color-orange-500);
+  color: #FFFFFF;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: 0 10px 20px rgba(230, 126, 81, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 25px rgba(230, 126, 81, 0.3);
+}
+
+.badge-tag {
+  background-color: var(--color-orange-100);
+  color: var(--color-orange-500);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
